@@ -9,9 +9,9 @@ sidebar_position: 1
 </p>
 
 
-### Horários IFPR Assis Chateaubriand - Versão 2027.1.1 (01/02/2027)
+### Horários IFPR Assis Chateaubriand - Versão 2027.1.1 (11/02/2027)
 <p>
-  Versão puramente de SIMULAÇÃO do horário para 2027
+  Versão com os preparativos para 2027.1
 </p>
 
 
@@ -24,9 +24,10 @@ sidebar_position: 1
 
 | Versão                              |   Início   |    Fim     |    Doc. SEI     |
 | ----------------------------------- | :--------: | :--------: | :-------------: |
-| 2027.1.v3                           | 01/02/2027 | Atual |  Relatório 4475756   |
-| 2027.1.v2                           | 01/02/2027 | Atual |  Relatório 4465525   |
-| 2027.1.v1                           | 01/02/2027 | Atual |  Simulação da grade de horários   |
+| 2027.1.v4                           | 11/02/2027 | Atual |  Triangulações 4554957 |
+| 2027.1.v3                           | 11/02/2027 | Atual |  Relatório 4475756   |
+| 2027.1.v2                           | 11/02/2027 | Atual |  Relatório 4465525   |
+| 2027.1.v1                           | 11/02/2027 | Atual |  Simulação da grade de horários   |
 
 
 

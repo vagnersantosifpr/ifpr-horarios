@@ -81,3 +81,31 @@ sidebar_position: 1
 ## PIF - Formação do Partiu IF
 - [PIF 2026](turma/pif2026)
 
+
+# EADLOG - Técnico Subsequente em Logistica - Ensino a Distância
+
+- [EADLOG2027](turma/eadlog2027)
+
+
+# EADMA - Técnico Subsequente em Meio Ambiente - Ensino a Distância
+
+- [EADMA2027](turma/eadma2027)
+
+
+
+# EADSP - Técnico Subsequente em Serviço Público - Ensino a Distância
+
+- [EADSP2027](turma/eadsp2027)
+
+
+
+# EADST - Técnico Subsequente em Segurança do Trabalho - Ensino a Distância
+
+- [EADST2027](turma/eadst2027)
+
+
+
+# EADTI - Técnico Subsequente em Vendas - Ensino a Distância
+
+- [EADVD2027](turma/eadvd2027)
+
